@@ -1,3 +1,3 @@
-import { Page404 } from 'components'
+import { DissolutionNotice } from 'components';
 
-export default Page404
+export default DissolutionNotice;
