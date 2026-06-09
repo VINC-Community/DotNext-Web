@@ -1,0 +1,78 @@
+.page {
+  min-height: 100vh;
+  background: #f4f1ea;
+  color: #1f2933;
+  font-family: 'SpoqaHanSansNeo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  padding: 48px 20px;
+}
+
+.document {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #ded8cd;
+  box-shadow: 0 18px 45px rgba(31, 41, 51, 0.08);
+  padding: 72px 72px 64px;
+}
+
+.title {
+  margin: 0 0 46px;
+  color: #111827;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.body {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 2;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.meta {
+  margin-top: 46px;
+  text-align: center;
+}
+
+.date,
+.company,
+.address,
+.liquidator {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.9;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.company {
+  margin-top: 22px;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 20px 12px;
+  }
+
+  .document {
+    padding: 42px 24px 40px;
+  }
+
+  .title {
+    margin-bottom: 34px;
+    font-size: 24px;
+  }
+
+  .body,
+  .date,
+  .company,
+  .address,
+  .liquidator {
+    font-size: 16px;
+  }
+}
